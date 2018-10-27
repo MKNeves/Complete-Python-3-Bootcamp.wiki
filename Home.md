@@ -1,3 +1,2 @@
-# Welcome to the   
-Complete-Python-3-Bootcamp   
-wiki!
+###  Welcome to the wiki!  
+# Complete-Python-3-Bootcamp  
